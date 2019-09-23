@@ -1,5 +1,6 @@
-Welcome to the omlily3 wiki!
+INTRODUCTION
 
+Omlily is an OpenMusic communication interface for Lilypond. It allows exportation of OM musical editors and importation of .ly files. 
 
 
 COMPATIBILITY
